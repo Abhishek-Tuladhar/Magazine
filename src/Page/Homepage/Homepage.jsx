@@ -186,19 +186,6 @@ function Homepage() {
                                                 Issue 01
                                             </span>
                                         </div>
-
-                                        {/* Title overlay — elegant */}
-                                        <div
-                                            className="absolute inset-x-0 bottom-0 px-5 pb-5 pt-12"
-                                            style={{ background: 'linear-gradient(to top, rgba(0,0,0,.7) 0%, transparent 100%)' }}
-                                        >
-                                            <p className="font-serif text-xl font-light text-white tracking-wide">
-                                                Kathmandu <span className="font-medium">Times</span>
-                                            </p>
-                                            <p className="text-[8px] uppercase tracking-[.2em] text-white/70 mt-1 font-light">
-                                                The AgriTech Quarterly
-                                            </p>
-                                        </div>
                                     </div>
 
                                     {/* Meta strip — refined */}
