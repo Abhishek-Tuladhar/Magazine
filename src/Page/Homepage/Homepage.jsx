@@ -248,7 +248,7 @@ function Homepage() {
                         >
                             <div className="relative overflow-hidden rounded-sm">
                                 <img
-                                    src={MagCover}
+                                    src={FashionCover}
                                     alt="Kathmandu Times"
                                     className="w-full transition-transform duration-700 group-hover:scale-105"
                                 />
@@ -280,14 +280,12 @@ function Homepage() {
                                 className="inline-block group"
                             >
                                 <h3 className="font-serif text-5xl lg:text-6xl font-light leading-[1.1] tracking-tight hover:text-gray-600 transition-colors">
-                                    Kathmandu <span className="font-medium">Times</span>
+                                    ECLIPSE <span className="font-medium">FASHION</span>
                                 </h3>
                             </a>
 
                             <p className="text-gray-600 leading-relaxed mt-6 mb-8 font-light max-w-lg">
-                                Exploring the future of agriculture, AgriTech innovations,
-                                sustainability, market trends, and expert insights shaping
-                                the global food ecosystem.
+                                Exploring the future of fashion through emerging trends, sustainable design, luxury craftsmanship, and the creative voices shaping global style.
                             </p>
 
                             <div className="flex flex-wrap items-center gap-4">
